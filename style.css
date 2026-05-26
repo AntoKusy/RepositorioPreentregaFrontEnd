@@ -1,0 +1,233 @@
+/* Arrancamos con el color de fondo y sacando los margenes */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #faf6f0; /* Un color almendra/crema súper pastel*/
+    font-family: Arial, sans-serif; /* Tipografía, la vieja y confiable*/
+}
+
+/* Estilos para la imagen de portada */
+.imagen-hero {
+    width: 100%; /* Obliga a q la imagen ocupe el 100% del ancho*/
+    height: auto; /* Mantiene la proporción para que no se deforme*/
+    display: block; /* Saca el espacio en blanco q los navegadores dejan abajo de las fotos */
+}
+
+/* Estilos para la sección de Inicio */
+#Inicio {
+    text-align: center; /* Centra el título, el párrafo y el botón */
+    padding: 40px 20px; /* Le da aire ¡nada de br!) */
+}
+
+#Inicio h2 {
+    margin-bottom: 15px; /* Separa el título del párrafo, sin br */
+    color: #4a3424; /*Color chocolate para los textos */
+}
+
+#Inicio p {
+    margin-bottom: 25px; /* Separa el párrafo del botón, sin br */
+    max-width: 800px; /* Hace que el texto no se estire al nfinito y mas alla */
+    margin-left: auto; /* Estos "auto" centran el bloque del párrafo en la pantalla */
+    margin-right: auto;
+    color: #6b5240;
+    line-height: 1.6; /* Da espacio entre renglones*/
+}
+
+/* Estilos para el menú de navegación */
+header nav ul {
+    display: flex;/* Pone los elementos del menú en fila, uno al lado del otro */
+    list-style: none;/*Chau puntitos negros de la lista! */
+    gap: 20px; /* Separa cada link entre sí con 20 px */
+}
+
+header nav ul li a {
+    text-decoration: none; /* Saca la línea de subrayado que viene por defecto en los enlaces */
+    color: #6b5240; /* El mismo tono marrón*/
+    font-weight: bold;/* Links más gruesos, sin strong */
+}
+
+/* Estilos para el botón de Explorar la Tienda */
+#Inicio button {
+    background-color: #c48b64; /* Color dulce de leche*/
+    color: #ffffff; /* Texto blanco */
+    padding: 12px 24px;/* Aire*/
+    font-size: 16px; /* Letra un toque más grande*/
+    font-weight: bold;/*Nada de strong */
+    border: none;/* Saca ese borde gris q trae por defecto el navegador */
+    border-radius: 5px; /* Un poquito de curvas */
+    cursor: pointer;/*Lo hace tocable*/
+}
+/* Aca empieza el estilo para las cards de tienda */
+
+#Tienda {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* Contenedor q pone los productos uno al lado del otro */
+.Contenedor-productos {
+    display: flex;
+    flex-wrap: wrap;     /* Wrpa, enrollar. Hace q las cards bajen si no entran */
+    justify-content: center; /* Centra las cards en la pantalla */
+    gap: 20px; /* Separa las card e/si*/
+}
+
+/* Estilo de cada cajon */
+.tarjeta-producto {
+    background-color: #ffffff; /* Fondo  */
+    border: 1px solid #6b5240; /* Un borde simple */
+    width: 250px; /* Ancho fijo*/
+    padding: 15px;
+    text-align: center;
+}
+
+/* Tamaño de las img de productos */
+.tarjeta-producto img {
+    width: 100%;
+    height: 180px;
+}
+
+.tarjeta-producto h3 {
+    color: #4a3424;
+    margin: 10px 0;
+}
+
+.tarjeta-producto p {
+    color: #6b5240;
+    margin-bottom: 10px;
+}
+
+/* Estilo para precio */
+.tarjeta-producto .precio {
+    font-weight: bold;
+    color: #c48b64;
+    margin-bottom: 15px;
+}
+
+/* Botón adentro de la card */
+.tarjeta-producto button {
+    background-color: #c48b64;
+    color: #ffffff;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* Terminamos con la tienda, vamos con las reseñas*/
+
+#Reseñas {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* Como los productos, mismo estilo, reseñas una al lado de la otra*/
+.contenedor-reseñas {
+    display: flex;
+    flex-wrap: wrap;     /* enrollar */
+    justify-content: center;
+    gap: 20px;
+}
+
+.tarjeta-reseña {
+    background-color: #ffffff;
+    border: 1px solid #6b5240; /* Mismo borde simple */
+    padding: 15px;
+    width: 280px;
+    text-align: left; /* Texto alineado a la izquierda */
+}
+
+.tarjeta-reseña h3 {
+    color: #4a3424;
+    margin-bottom: 5px;
+}
+
+.tarjeta-reseña .calificacion {
+    margin-bottom: 10px;
+}
+
+.tarjeta-reseña p {
+    color: #6b5240;
+}
+
+
+/* Editamos el estilo del formulario de contacto*/
+
+#Contacto {
+    text-align: center; /* Centra el titulo y el parrafo */
+    padding: 40px 20px;
+}
+
+#Contacto h2 {
+    color: #4a3424;
+    margin-bottom: 10px;
+}
+
+#Contacto p {
+    color: #6b5240;
+    margin-bottom: 25px;
+}
+
+/* Estilo para el contenedor del formulario */
+#Contacto form {
+    max-width: 400px; /* para q el formulario no sea gigante a lo ancho */
+    margin: 0 auto;   /* centrar*/
+    text-align: left; /* Las etiquetas a la izquierda */
+}
+
+/* Estilo para los cajones div que envuelven cada campo */
+#Contacto form div {
+    margin-bottom: 15px; /* Separa un campo del otro hacia abajo, sin br */
+}
+
+/* Hace que las etiquetas de texto queden ARRIBA de los cuadros de entrada */
+#Contacto form label {
+    display: block; 
+    color: #4a3424;
+    margin-bottom: 5px; /* Separa la etiqueta del cuadro */
+    font-weight: bold;
+}
+
+/* Estilo para los cuadros de input */
+#Contacto form input, 
+#Contacto form textarea {
+    width: 100%; /* Obliga al cuadro a ocupar todo el ancho del formulario */
+    padding: 8px;
+    border: 1px solid #6b5240; /* Mismo borde simple*/
+    border-radius: 5px;
+}
+
+/* Boton de enviar */
+#Contacto form button {
+    background-color: #c48b64;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    display: block;
+    width: 100%; /* Hace que el botn ocupe todo el ancho del formulario */
+    margin-top: 10px;
+}
+
+
+/* Estilo del footer*/
+
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #f5dbc2; /* colorcito al footer */
+    color: #6b5240;
+    margin-top: 40px; /* Lo separa del formulario, sin br x 100 */
+}
+
+footer p {
+    margin-bottom: 5px;
+}

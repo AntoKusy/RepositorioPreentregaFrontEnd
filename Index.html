@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kusy Cakes Studio | Tienda Online</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- El CSS da el estilo -->
+</head>
+<body>
+    <!-- Header, poner logo, titulo y armar lista para el menu de navegacion -->
+    <header> <img src="LogoKusyCakes.png" alt="Logo Kusy Cakes" width="50">
+        <h1> Kusy Cakes Studio</h1>
+        <nav>
+            <ul>
+                <li><a href="#Inicio">Inicio</a></li>
+                <li><a href="#Tienda">Tienda</a></li>
+                <li><a href="#Reseñas">Reseñas</a></li>
+                <li><a href="#Contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Main, aca empieza el contenido de la pagina. Usar los # para identificar secciones -->
+    <main>
+        <!--Aca es la seccion de inicio, intro de la web -->
+        <section id="Inicio"> <img src="slider0002.jpg" alt="Pastelera decorando una torta de Kusy Cakes Studio" class="imagen-hero">
+            <h2>Pasteleria Artesanal & Cursos</h2>
+            <p>Creamos momentos dulces con recetas unicas. Lleva la magia de nuestra cocina a tu casa, con nuestros talleres online, recetarios digitales y box de regalos premium, horneados con amor.</p>
+            <button type="button">Explorar la tienda</button>
+
+        </section>
+            <!-- Aca empieza la seccion de la tienda, 
+             usar DIV (cajones) y article (para rotular), poner imagenes q esten en la misma carpeta! -->
+        <section id="Tienda">
+            <h2>Nuestra tienda online</h2>
+            <p>Elegi tus tentaciones favoritas y llevalas en un clic</p>
+
+            <div class="Contenedor-productos">
+                <article class="tarjeta-producto">
+                    <img src="RollCanela.jpg" alt="Rolls de canela tibios con frosting">
+                    <h3>Rolls de canela</h3>
+                    <p>Suaves, esponjosos, con un sabor intenso a canela</p>
+                    <p class="precio"> $1000</p>
+                    <button type="button">Agregar al carrito</button>
+                </article>
+
+                <article class="tarjeta-producto">
+                    <img src="TortaBrownie.jpg" alt="Torta brownie con dulce de leche y merengue">
+                    <h3>Torta Brownie</h3>
+                    <p>Base de brownie súper húmeda, dulce de leche y merengue italiano.</p>
+                    <p class="precio">$3500.00</p>
+                    <button type="button">Agregar al carrito</button>
+                </article>
+
+                <article class="tarjeta-producto">
+                    <img src="mockupRecetario4.jpg" alt="Portada del Recetario Digital de Kusy Cakes Studio">
+                    <h3>Recetario Digital PDF</h3>
+                    <p>Todas mis recetas secretas de budines, scones y brownies con el paso a paso detallado.</p>
+                    <p class="precio">$9900</p>
+                    <button type="button">Comprar PDF</button>
+                </article>
+
+                <article class="tarjeta-producto">
+                    <img src="PizarraCursos.jpg" alt="Pizarra del estudio anunciando los próximos talleres">
+                    <h3>Talleres & Cursos</h3>
+                    <p>Aprende las técnicas de la pastelería artesanal desde cero con nuestras clases prácticas.</p>
+                    <p class="precio">$8000</p>
+                    <button type="button">Consultar Fechas</button>
+                </article>
+
+            </div>
+        </section> 
+        <!-- Cierra seccion de tienda, empieza seccion de reseñas -->
+        <section id="Reseñas">
+            <h2>Lo que dicen nuestros clientes</h2>
+            <p>Ellos ya probaron la magia de Kusy Cakes Studio y esto es lo que opinan.</p>
+
+            <div class="contenedor-reseñas">
+                
+                <article class="tarjeta-reseña">
+                    <h3>Mariana R.</h3>
+                    <p class="calificacion">⭐⭐⭐⭐⭐</p>
+                    <p>"Los cinnamon rolls son de otro planeta, súper esponjosos y vienen tibios. ¡Se volvieron mi vicio de los fines de semana!"</p>
+                </article>
+
+                <article class="tarjeta-reseña">
+                    <h3>Carlos T.</h3>
+                    <p class="calificacion">⭐⭐⭐⭐⭐</p>
+                    <p>"Compré el Recetario PDF y las recetas están explicadas de una forma que es imposible que te salga mal. El brownie un 10."</p>
+                </article>
+
+                <article class="tarjeta-reseña">
+                    <h3>Facundo G.</h3>
+                    <p class="calificacion">⭐⭐⭐⭐⭐</p>
+                    <p>"Hice el taller presencial de pastelería artesanal y aprendí un montón de técnicas que no te explican en ningún video de internet."</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Fin reseñas. Empieza la seccion de Contacto.
+         Usar formulario, label, submit -->
+        <section id="Contacto">
+            <h2>Contactanos</h2>
+            <p>Tenes dudas, queres hacer un pedido, cotizar una torta personalizada? Escribime</p>
+
+            <form action="https://formspree.io/f/xvzykyqy" method="post">
+         <!-- Crear campos para el formulario, nombre, correo, etc.
+         Usar DIV (cajones) -->
+             <div>
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre y apellido" required>
+             </div>
+             <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="ejemplo@mail.com" required>
+             </div>
+             <div>
+                <label for="mensaje">Dejame tu consulta</label>
+                <textarea name="mensaje" id="mensaje" rows="5" placeholder="Contame que necesitas..." required></textarea>
+             </div>
+                <button type="submit">Enviar mensaje</button>
+
+            </form>            
+         </section>
+    </main>
+    <!-- Cierra el cuerpo de la pagina!
+    Arrancamos el pie -->
+    <footer>
+        <p>&copy; 2026 Kusy Cakes Studio. Todos los derechos reservados.</p>
+        <p>Diseñado con amor para nuestra comunidad pastelera.</p>
+
+
+    </footer>
+    
+</body>
+</html>
